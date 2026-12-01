@@ -7,9 +7,17 @@
 [![tests](https://github.com/sad2em/appwright/actions/workflows/tests.yml/badge.svg)](https://github.com/sad2em/appwright/actions)
 ![status](https://img.shields.io/badge/status-beta-orange) ![license](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)
 
-شاهد البرامج المثبّتة على لينكس وعدّلها واحذفها من قائمة واحدة بسيطة.
+**قائمة واحدة بسيطة لكل البرامج على جهاز لينكس.** غيّر أسماءها وأيقوناتها، أخفِها، أضف برامج جديدة، أو احذفها بشكل نظيف. تعمل بنفس الطريقة مع حزم النظام وFlatpak وSnap وAppImage.
+
+<p align="center">
+  <img src="docs/main.png" alt="النافذة الرئيسية" width="720">
+</p>
 
 > **نسخة تجريبية (0.3).** جُرّبت على أنظمة شبيهة بـ Debian/Ubuntu وعلى Fedora (GNOME). اقرأ قسم «حالة الدعم» قبل حذف حزم النظام.
+
+## لماذا
+
+قائمة برامجك خليط: بعضها من توزيعتك، وبعضها من Flatpak أو Snap، وبعضها ملفات AppImage حمّلتها، وبعضها بلا أيقونة. إصلاحها أو حذفها يحتاج أداة مختلفة لكل نوع. Appwright يجمعها في مكان واحد، ويُريك ما الذي سيُحذف معها قبل أن يحدث.
 
 ## ماذا يفعل
 
@@ -23,9 +31,8 @@
 
 ## التثبيت
 
-حمّل `appwright-install.sh` من [صفحة الإصدارات](https://github.com/sad2em/appwright/releases) ثم نفّذ:
-
 ```
+curl -LO https://github.com/sad2em/appwright/releases/latest/download/appwright-install.sh
 sh appwright-install.sh
 ```
 
