@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Appwright
+GenericName=App Manager
+Comment=See, edit and remove the programs in your menu
+Exec=appwright gui
+Icon=io.github.appwright.Appwright
+Terminal=false
+Categories=System;Settings;GTK;
+Keywords=apps;menu;launcher;remove;uninstall;flatpak;snap;appimage;
+StartupNotify=true

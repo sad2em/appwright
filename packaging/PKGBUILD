@@ -1,0 +1,20 @@
+# Maintainer: Asaad Eido
+pkgname=appwright
+pkgver=0.3.0
+pkgrel=1
+pkgdesc="See, edit and remove the programs in your menu"
+arch=('any')
+url="https://github.com/sad2em/appwright"
+license=('GPL-3.0-or-later')
+depends=('python' 'python-gobject' 'gtk4' 'polkit')
+makedepends=('python-build' 'python-installer' 'python-setuptools')
+source=("$pkgname-$pkgver.tar.gz")
+sha256sums=('SKIP')
+build() { cd "$pkgname-$pkgver"; python -m build --wheel --no-isolation; }
+package() {
+  cd "$pkgname-$pkgver"
+  python -m installer --destdir="$pkgdir" dist/*.whl
+  install -Dm644 data/io.github.appwright.Appwright.desktop -t "$pkgdir/usr/share/applications/"
+  install -Dm644 data/io.github.appwright.Appwright.metainfo.xml -t "$pkgdir/usr/share/metainfo/"
+  install -Dm644 data/io.github.appwright.Appwright.svg -t "$pkgdir/usr/share/icons/hicolor/scalable/apps/"
+}

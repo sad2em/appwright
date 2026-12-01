@@ -1,0 +1,947 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: adder.py:133
+msgid "Opens this address in your web browser."
+msgstr ""
+
+#: adder.py:214
+msgid "Appwright doesn’t know how to start that kind of file."
+msgstr ""
+
+#: adder.py:228
+msgid "This menu entry will be added as it is."
+msgstr ""
+
+#: adder.py:108
+msgid "Choose a file, or type a command or a web address."
+msgstr ""
+
+#: adder.py:128
+msgid "That web address has characters that can’t be used."
+msgstr ""
+
+#: adder.py:143
+msgid "Type a command."
+msgstr ""
+
+#: adder.py:162
+msgid "Couldn’t find a program to start inside that folder."
+msgstr ""
+
+#: adder.py:205
+msgid "Scripts usually print text, so it will open in a terminal window. You can change that."
+msgstr ""
+
+#: adder.py:223
+msgid "That isn’t a complete menu entry (it needs a Name and a command)."
+msgstr ""
+
+#: adder.py:118
+msgid "That file or folder doesn’t exist."
+msgstr ""
+
+#: adder.py:141
+msgid "That command has an unclosed quote."
+msgstr ""
+
+#: adder.py:146
+msgid "“%s” isn’t a program on this computer."
+msgstr ""
+
+#: adder.py:168
+msgid "Found %d programs in that folder. Using “%s”."
+msgstr ""
+
+#: adder.py:189
+msgid "Appwright will allow this file to run. It isn’t run now."
+msgstr ""
+
+#: adder.py:191
+msgid "To find icons inside AppImage files automatically, install “squashfs-tools”."
+msgstr ""
+
+#: adder.py:197
+msgid "Java doesn’t seem to be installed, so this may not start."
+msgstr ""
+
+#: adder.py:221
+msgid "Couldn’t read that file: %s"
+msgstr ""
+
+#: adder.py:242
+msgid "“%s” is already in your menu."
+msgstr ""
+
+#: adder.py:247
+msgid "Couldn’t allow the file to run: %s"
+msgstr ""
+
+#: backends.py:127
+msgid "The removal didn’t finish."
+msgstr ""
+
+#: backends.py:95
+msgid "This needs administrator rights, but no way to ask for your password was found (pkexec). Install polkit, or run Appwright with sudo."
+msgstr ""
+
+#: backends.py:115
+msgid "The password prompt was closed, so nothing was changed."
+msgstr ""
+
+#: backends.py:117
+msgid "The password wasn’t accepted, so nothing was changed."
+msgstr ""
+
+#: backends.py:119
+msgid "Another program is installing or updating software right now, for example Software Updater. Wait until it finishes, then try again. Nothing was changed."
+msgstr ""
+
+#: backends.py:122
+msgid "The program is still running. Close it, then try again."
+msgstr ""
+
+#: backends.py:124
+msgid "Other programs on this computer need it, so it can’t be removed on its own."
+msgstr ""
+
+#: backends.py:126
+msgid "It took too long and was stopped. Nothing was changed."
+msgstr ""
+
+#: cli.py:32
+msgid "“%s” matches several programs: %s"
+msgstr ""
+
+#: cli.py:42
+msgid "Manage the programs in your menu."
+msgstr ""
+
+#: cli.py:44
+msgid "machine-readable output"
+msgstr ""
+
+#: cli.py:46
+msgid "list programs"
+msgstr ""
+
+#: cli.py:47
+msgid "include hidden and system entries"
+msgstr ""
+
+#: cli.py:49
+msgid "show one program"
+msgstr ""
+
+#: cli.py:50
+msgid "change a program’s menu entry"
+msgstr ""
+
+#: cli.py:56
+msgid "add a program to the menu"
+msgstr ""
+
+#: cli.py:58
+msgid "an AppImage or program file"
+msgstr ""
+
+#: cli.py:59
+msgid "remove a program (shows a preview unless --yes)"
+msgstr ""
+
+#: cli.py:62
+msgid "Appwright’s Trash"
+msgstr ""
+
+#: cli.py:65
+msgid "check this computer"
+msgstr ""
+
+#: cli.py:66
+msgid "open the window"
+msgstr ""
+
+#: cli.py:67
+msgid "right-click item “Manage in Appwright”"
+msgstr ""
+
+#: cli.py:69
+msgid "open the window on one program"
+msgstr ""
+
+#: cli.py:175
+msgid "Done.\n"
+msgstr ""
+
+#: cli.py:185
+msgid "Saved.\n"
+msgstr ""
+
+#: cli.py:31
+msgid "No program matches “%s”."
+msgstr ""
+
+#: cli.py:97
+msgid "The window needs GTK 4 and PyGObject (%s). The command line still works: try “appwright list”.\n"
+msgstr ""
+
+#: cli.py:121
+msgid "Right-click item is %s; %d program(s) have it."
+msgstr ""
+
+#: cli.py:125
+msgid "That isn’t a valid menu entry name.\n"
+msgstr ""
+
+#: cli.py:169
+msgid "Added: %s\n"
+msgstr ""
+
+#: cli.py:184
+msgid "Nothing to change.\n"
+msgstr ""
+
+#: cli.py:194
+msgid "This will remove: %s"
+msgstr ""
+
+#: cli.py:202
+msgid "This can’t be undone from here — reinstall from your software center."
+msgstr ""
+
+#: cli.py:116
+msgid "Right-click item: %s. %d program(s) updated, %d problem(s)."
+msgstr ""
+
+#: cli.py:135
+msgid "Trash is empty."
+msgstr ""
+
+#: cli.py:142
+msgid "Restored.\n"
+msgstr ""
+
+#: cli.py:168
+msgid "Give --file, or both --name and --command.\n"
+msgstr ""
+
+#: cli.py:177
+msgid "Back to the original."
+msgstr ""
+
+#: cli.py:177
+msgid "Nothing to revert."
+msgstr ""
+
+#: cli.py:196
+msgid "It will also remove: %s"
+msgstr ""
+
+#: cli.py:198
+msgid "Plus %d supporting item(s) nothing else needs."
+msgstr ""
+
+#: cli.py:200
+msgid "Related programs you can add with --also: %s"
+msgstr ""
+
+#: cli.py:204
+msgid "Run again with --yes to do it."
+msgstr ""
+
+#: cli.py:121
+msgid "on"
+msgstr ""
+
+#: cli.py:121
+msgid "off"
+msgstr ""
+
+#: cli.py:138
+msgid "Say which item to restore.\n"
+msgstr ""
+
+#: cli.py:144
+msgid "Emptied %d item(s).\n"
+msgstr ""
+
+#: cli.py:141
+msgid "Nothing in the Trash is called “%s”.\n"
+msgstr ""
+
+#: editor.py:174
+msgid "Name"
+msgstr ""
+
+#: editor.py:175
+msgid "Command"
+msgstr ""
+
+#: editor.py:85
+msgid "This entry has an unusual name and can’t be edited safely."
+msgstr ""
+
+#: editor.py:145
+msgid "The change wasn’t saved because the result wasn’t a valid launcher."
+msgstr ""
+
+#: editor.py:212
+msgid "This entry has an unusual name."
+msgstr ""
+
+#: editor.py:280
+msgid "That isn’t a file."
+msgstr ""
+
+#: editor.py:288
+msgid "The file isn’t allowed to run. Allow it first, or tick the option to do so."
+msgstr ""
+
+#: editor.py:61
+msgid "%s can’t contain line breaks or control characters."
+msgstr ""
+
+#: editor.py:63
+msgid "%s can’t be empty."
+msgstr ""
+
+#: editor.py:65
+msgid "%s is too long."
+msgstr ""
+
+#: editor.py:106
+msgid "Description"
+msgstr ""
+
+#: editor.py:113
+msgid "Icon"
+msgstr ""
+
+#: editor.py:116
+msgid "Categories"
+msgstr ""
+
+#: editor.py:98
+msgid "Couldn’t read the launcher: %s"
+msgstr ""
+
+#: gui.py:32
+msgid "Programs installed with your distribution’s package manager (apt, dnf, pacman)."
+msgstr ""
+
+#: gui.py:33
+msgid "Programs from Flatpak, which run in their own sandbox."
+msgstr ""
+
+#: gui.py:34
+msgid "Programs from the Snap store."
+msgstr ""
+
+#: gui.py:35
+msgid "Single files you downloaded and run directly."
+msgstr ""
+
+#: gui.py:36
+msgid "Menu entries made by you or by a script."
+msgstr ""
+
+#: gui.py:38
+msgid "System packages"
+msgstr ""
+
+#: gui.py:39
+msgid "Custom launchers"
+msgstr ""
+
+#: gui.py:154
+msgid "Add a program to the menu"
+msgstr ""
+
+#: gui.py:164
+msgid "Settings"
+msgstr ""
+
+#: gui.py:165
+msgid "About Appwright"
+msgstr ""
+
+#: gui.py:455
+msgid "Choose an icon"
+msgstr ""
+
+#: gui.py:457
+msgid "Pictures (PNG, SVG)"
+msgstr ""
+
+#: gui.py:519
+msgid "Cancel"
+msgstr ""
+
+#: gui.py:630
+msgid "Open Software"
+msgstr ""
+
+#: gui.py:630
+msgid "Couldn’t find a software center. Open it from your applications menu."
+msgstr ""
+
+#: gui.py:637
+msgid "OK"
+msgstr ""
+
+#: gui.py:641
+msgid "Welcome to Appwright"
+msgstr ""
+
+#: gui.py:649
+msgid "Get started"
+msgstr ""
+
+#: gui.py:653
+msgid "Manage the programs in your menu. Free software (GPL-3.0-or-later)."
+msgstr ""
+
+#: gui.py:680
+msgid "Close"
+msgstr ""
+
+#: gui.py:704
+msgid "Log out to finish"
+msgstr ""
+
+#: gui.py:717
+msgid "Later"
+msgstr ""
+
+#: gui.py:784
+msgid "Continue"
+msgstr ""
+
+#: gui.py:948
+msgid "Remove"
+msgstr ""
+
+#: gui.py:952
+msgid "Removing…"
+msgstr ""
+
+#: gui.py:149
+msgid "Search programs"
+msgstr ""
+
+#: gui.py:153
+msgid "Add to menu"
+msgstr ""
+
+#: gui.py:167
+msgid "Main menu"
+msgstr ""
+
+#: gui.py:211
+msgid "Want to install new programs? Use your software center."
+msgstr ""
+
+#: gui.py:232
+msgid "Undo"
+msgstr ""
+
+#: gui.py:254
+msgid "All apps"
+msgstr ""
+
+#: gui.py:254
+msgid "Trash"
+msgstr ""
+
+#: gui.py:254
+msgid "Advanced"
+msgstr ""
+
+#: gui.py:401
+msgid "Choose icon…"
+msgstr ""
+
+#: gui.py:418
+msgid "Run in a terminal window"
+msgstr ""
+
+#: gui.py:428
+msgid "Save"
+msgstr ""
+
+#: gui.py:440
+msgid "Remove…"
+msgstr ""
+
+#: gui.py:487
+msgid "Restore puts files back where they were. Programs removed through your system, Flatpak or Snap aren’t kept here — reinstall those from your software center."
+msgstr ""
+
+#: gui.py:505
+msgid "Restore"
+msgstr ""
+
+#: gui.py:508
+msgid "Delete for good…"
+msgstr ""
+
+#: gui.py:643
+msgid "Here you can rename, hide, change or remove the programs in your menu. Nothing is changed until you press a button, and your personal changes can always be undone."
+msgstr ""
+
+#: gui.py:658
+msgid "Appearance"
+msgstr ""
+
+#: gui.py:660
+msgid "Follow system"
+msgstr ""
+
+#: gui.py:660
+msgid "Light"
+msgstr ""
+
+#: gui.py:660
+msgid "Dark"
+msgstr ""
+
+#: gui.py:669
+msgid "Show hidden apps and system items in All apps"
+msgstr ""
+
+#: gui.py:673
+msgid "Add “Manage in Appwright” to the right-click menu of programs"
+msgstr ""
+
+#: gui.py:677
+msgid "Works in GNOME’s app grid and dock. For programs from your system it keeps a small personal copy of their menu entry, refreshed each time Appwright starts. Turning this off removes it again."
+msgstr ""
+
+#: gui.py:687
+msgid "Updating right-click menus…"
+msgstr ""
+
+#: gui.py:706
+msgid "Your desktop reads its menus when you log in, so “Manage in Appwright” may only appear in the right-click menu after you log out and back in. Save your work first. You can also do this later."
+msgstr ""
+
+#: gui.py:719
+msgid "Log out now"
+msgstr ""
+
+#: gui.py:729
+msgid "Drop a file here, choose one, or type a command or web address. It works for AppImages, scripts, .jar files, program folders and .desktop files."
+msgstr ""
+
+#: gui.py:732
+msgid "File, folder, command or web address"
+msgstr ""
+
+#: gui.py:750
+msgid "Description (optional)"
+msgstr ""
+
+#: gui.py:809
+msgid "Add"
+msgstr ""
+
+#: gui.py:818
+msgid "Looking at it…"
+msgstr ""
+
+#: gui.py:849
+msgid "Choose file…"
+msgstr ""
+
+#: gui.py:849
+msgid "Choose folder…"
+msgstr ""
+
+#: gui.py:885
+msgid "Remove %s"
+msgstr ""
+
+#: gui.py:886
+msgid "Checking what removing it would affect…"
+msgstr ""
+
+#: gui.py:924
+msgid "Keep my settings and data"
+msgstr ""
+
+#: gui.py:925
+msgid "Also remove its settings and data (moved to Trash first)"
+msgstr ""
+
+#: gui.py:953
+msgid "Removing… please wait."
+msgstr ""
+
+#: gui.py:371
+msgid "Pick a program to see its details."
+msgstr ""
+
+#: gui.py:377
+msgid "← Back"
+msgstr ""
+
+#: gui.py:378
+msgid "Back to the list"
+msgstr ""
+
+#: gui.py:389
+msgid "You’ve changed this entry. The original is kept and can be restored."
+msgstr ""
+
+#: gui.py:398
+msgid "The program file for this entry is missing, so it can’t start. It may have been moved or deleted. You can remove this entry."
+msgstr ""
+
+#: gui.py:409
+msgid "Changing the command can stop this program from starting. Use Revert to go back."
+msgstr ""
+
+#: gui.py:422
+msgid "Show on my Desktop"
+msgstr ""
+
+#: gui.py:423
+msgid "Start when I log in"
+msgstr ""
+
+#: gui.py:433
+msgid "Revert"
+msgstr ""
+
+#: gui.py:438
+msgid "Show in menu"
+msgstr ""
+
+#: gui.py:438
+msgid "Hide from menu"
+msgstr ""
+
+#: gui.py:475
+msgid "Couldn’t use that picture"
+msgstr ""
+
+#: gui.py:510
+msgid "Delete this for good?"
+msgstr ""
+
+#: gui.py:510
+msgid "It can’t be restored afterwards."
+msgstr ""
+
+#: gui.py:511
+msgid "Delete"
+msgstr ""
+
+#: gui.py:537
+msgid "Couldn’t do that"
+msgstr ""
+
+#: gui.py:691
+msgid "Couldn’t update right-click menus"
+msgstr ""
+
+#: gui.py:772
+msgid "No icon found. Choose one, or leave it as it is."
+msgstr ""
+
+#: gui.py:839
+msgid "Choose a folder"
+msgstr ""
+
+#: gui.py:839
+msgid "Choose a program"
+msgstr ""
+
+#: gui.py:866
+msgid "Found on this computer — not in your menu yet:"
+msgstr ""
+
+#: gui.py:902
+msgid "Couldn’t check"
+msgstr ""
+
+#: gui.py:911
+msgid "Remove %s?"
+msgstr ""
+
+#: gui.py:913
+msgid "These need it, so they’ll be removed too:"
+msgstr ""
+
+#: gui.py:920
+msgid "Also remove these related programs? (optional)"
+msgstr ""
+
+#: gui.py:938
+msgid "You’ll be asked for your password because this changes the whole computer."
+msgstr ""
+
+#: gui.py:944
+msgid "It can’t be removed here"
+msgstr ""
+
+#: gui.py:963
+msgid "It wasn’t removed"
+msgstr ""
+
+#: gui.py:256
+msgid "Hidden apps"
+msgstr ""
+
+#: gui.py:257
+msgid "System items"
+msgstr ""
+
+#: gui.py:492
+msgid "Pick an item to restore it."
+msgstr ""
+
+#: gui.py:492
+msgid "The Trash is empty."
+msgstr ""
+
+#: gui.py:494
+msgid "Empty Trash…"
+msgstr ""
+
+#: gui.py:574
+msgid "Looking for your programs…"
+msgstr ""
+
+#: gui.py:574
+msgid "Nothing here yet."
+msgstr ""
+
+#: gui.py:575
+msgid "No programs match your search."
+msgstr ""
+
+#: gui.py:716
+msgid "Couldn’t open the log-out screen"
+msgstr ""
+
+#: gui.py:716
+msgid "Please log out from your desktop’s menu."
+msgstr ""
+
+#: gui.py:770
+msgid "Your chosen icon."
+msgstr ""
+
+#: gui.py:872
+msgid "Add…"
+msgstr ""
+
+#: gui.py:917
+msgid "%d supporting item(s) that nothing else needs will go too."
+msgstr ""
+
+#: gui.py:933
+msgid "and %d more"
+msgstr ""
+
+#: gui.py:934
+msgid "Settings and data found: "
+msgstr ""
+
+#: gui.py:330
+msgid "item(s)"
+msgstr ""
+
+#: gui.py:346
+msgid "File missing"
+msgstr ""
+
+#: gui.py:496
+msgid "Empty the Trash?"
+msgstr ""
+
+#: gui.py:496
+msgid "These items will be deleted for good."
+msgstr ""
+
+#: gui.py:497
+msgid "Empty Trash"
+msgstr ""
+
+#: gui.py:873
+msgid "Add %s"
+msgstr ""
+
+#: gui.py:769
+msgid "Icon found inside the file."
+msgstr ""
+
+#: gui.py:769
+msgid "Icon found next to the file."
+msgstr ""
+
+#: gui.py:770
+msgid "Icon found on this computer."
+msgstr ""
+
+#: gui.py:351
+msgid "file missing"
+msgstr ""
+
+#: integration.py:79
+msgid "Manage in Appwright"
+msgstr ""
+
+#: model.py:24
+msgid "System package"
+msgstr ""
+
+#: model.py:26
+msgid "Custom launcher"
+msgstr ""
+
+#: protected.py:79
+msgid "It’s part of your desktop. Removing it would also remove other parts your computer needs to start and connect to the network."
+msgstr ""
+
+#: protected.py:83
+msgid "Removing it would take a very large number of other things with it. Appwright won’t do that automatically."
+msgstr ""
+
+#: removal.py:153
+msgid "Those programs come from different places and can’t be removed together."
+msgstr ""
+
+#: removal.py:160
+msgid "Appwright can’t find the package manager it needs for this program."
+msgstr ""
+
+#: removal.py:163
+msgid "Couldn’t tell which package this program belongs to."
+msgstr ""
+
+#: removal.py:176
+msgid "Appwright couldn’t check what removing it would affect, so it won’t do it."
+msgstr ""
+
+#: removal.py:169
+msgid "This program has a name Appwright won’t pass to a system command."
+msgstr ""
+
+#: removal.py:197
+msgid "Flatpak isn’t installed, so this program can’t be removed."
+msgstr ""
+
+#: removal.py:269
+msgid "Moved the menu entry and files to Appwright’s Trash"
+msgstr ""
+
+#: removal.py:274
+msgid "Moved settings and data to Appwright’s Trash"
+msgstr ""
+
+#: removal.py:206
+msgid "Snap isn’t installed, so this program can’t be removed."
+msgstr ""
+
+#: removal.py:224
+msgid "Appwright couldn’t tell where this program came from, so it can’t remove it. You can still hide it from the menu."
+msgstr ""
+
+#: removal.py:220
+msgid "Only the menu entry is removed. The program itself wasn’t installed by Appwright and stays where it is."
+msgstr ""
+
+#: removal.py:218
+msgid "The program file is outside your home folder, so only its menu entry is removed."
+msgstr ""
+
+#: viewmodel.py:182
+msgid "Saved"
+msgstr ""
+
+#: viewmodel.py:331
+msgid "Added to the menu"
+msgstr ""
+
+#: viewmodel.py:369
+msgid "Restored"
+msgstr ""
+
+#: viewmodel.py:374
+msgid "Deleted for good"
+msgstr ""
+
+#: viewmodel.py:379
+msgid "Trash emptied"
+msgstr ""
+
+#: viewmodel.py:198
+msgid "Back to the original"
+msgstr ""
+
+#: viewmodel.py:229
+msgid "Hidden: %s"
+msgstr ""
+
+#: viewmodel.py:229
+msgid "Shown: %s"
+msgstr ""
+
+#: viewmodel.py:293
+msgid "Added to the menu: %s"
+msgstr ""
+
+#: viewmodel.py:322
+msgid "Shortcut added to your Desktop"
+msgstr ""
+
+#: viewmodel.py:322
+msgid "Shortcut removed from your Desktop"
+msgstr ""
+
+#: viewmodel.py:326
+msgid "It will start when you log in"
+msgstr ""
+
+#: viewmodel.py:326
+msgid "It won’t start when you log in"
+msgstr ""
+
+#: viewmodel.py:210
+msgid "Hiding %s…"
+msgstr ""
+
+#: viewmodel.py:210
+msgid "Showing %s…"
+msgstr ""
+
+#: viewmodel.py:221
+msgid "Couldn’t change %s: %s"
+msgstr ""
+
+#: viewmodel.py:284
+msgid "Done, but %d program(s) couldn’t be updated."
+msgstr ""
+
+#: viewmodel.py:286
+msgid "“Manage in Appwright” added to right-click menus"
+msgstr ""
+
+#: viewmodel.py:287
+msgid "“Manage in Appwright” removed from right-click menus"
+msgstr ""
+
+#: viewmodel.py:313
+msgid "That isn’t a PNG or SVG picture."
+msgstr ""
+
+#: viewmodel.py:354
+msgid "Removed: %s. To get it back, install it again from your software center."
+msgstr ""
+
+#: viewmodel.py:360
+msgid "Removed: %s"
+msgstr ""

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.appwright.Appwright</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Appwright</name>
+  <summary>See, edit and remove the programs in your menu</summary>
+  <description>
+    <p>One simple list of every program on your computer, whether it came from your distribution, Flatpak, Snap, an AppImage or a custom launcher.</p>
+    <p>Rename programs, change their icon, hide them, or remove them. Before anything is removed you see exactly what goes with it, and settings can be kept.</p>
+  </description>
+  <launchable type="desktop-id">io.github.appwright.Appwright.desktop</launchable>
+  <url type="homepage">https://github.com/sad2em/appwright</url>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="0.3.0" date="2026-12-01"/></releases>
+</component>

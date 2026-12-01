@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appwright"
+version = "0.3.0"
+description = "See, edit and cleanly remove the programs on your Linux computer"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "GPL-3.0-or-later" }
+authors = [{ name = "Asaad Eido" }]
+
+[project.urls]
+Homepage = "https://github.com/sad2em/appwright"
+Issues = "https://github.com/sad2em/appwright/issues"
+classifiers = [
+  "Environment :: X11 Applications :: GTK",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = []          # PyGObject + GTK 4 come from your distribution, not from pip
+
+[project.scripts]
+appwright = "appwright.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
